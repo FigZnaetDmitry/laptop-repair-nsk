@@ -9,28 +9,23 @@
   <link rel="canonical" href="https://figznaetdmitry.github.io/laptop-repair-nsk/">
   <link rel="stylesheet" href="style.css">
 
-  <!-- Google Analytics 4: замените G-XXXXXXXXXX на ваш ID потока -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-11L9JWCRJW"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
+    gtag('config', 'G-11L9JWCRJW');
   </script>
 
-  <!-- Яндекс Метрика: замените XXXXXXXX на номер счётчика -->
+  <!-- Яндекс Метрика (замените XXXXXXXX на номер счётчика) -->
   <script type="text/javascript">
      (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
      m[i].l=1*new Date();
      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
      (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
-     ym(XXXXXXXX, "init", {
-          clickmap:true,
-          trackLinks:true,
-          accurateTrackBounce:true,
-          webvisor:true
-     });
+     ym(XXXXXXXX, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true });
   </script>
   <noscript><div><img src="https://mc.yandex.ru/watch/XXXXXXXX" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 
@@ -58,49 +53,27 @@
       "latitude": 55.030204,
       "longitude": 82.920430
     },
-    "areaServed": {
-      "@type": "City",
-      "name": "Новосибирск"
-    },
+    "areaServed": { "@type": "City", "name": "Новосибирск" },
     "openingHoursSpecification": {
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-      "opens": "00:00",
-      "closes": "23:59"
+      "opens": "00:00", "closes": "23:59"
     },
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
       "name": "Услуги по ремонту ноутбуков в Новосибирске",
       "itemListElement": [
         {
-          "@type": "Offer",
-          "price": "1200",
-          "priceCurrency": "RUB",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Замена экрана (матрицы) и ремонт клавиатуры ноутбука",
-            "description": "Оперативная замена разбитых дисплеев IPS/OLED, шлейфов матрицы, а также ремонт или полная замена залитой клавиатуры."
-          }
+          "@type": "Offer", "price": "1200", "priceCurrency": "RUB",
+          "itemOffered": { "@type": "Service", "name": "Замена экрана (матрицы) и ремонт клавиатуры ноутбука", "description": "Оперативная замена разбитых дисплеев IPS/OLED, шлейфов матрицы, а также ремонт или полная замена залитой клавиатуры." }
         },
         {
-          "@type": "Offer",
-          "price": "1800",
-          "priceCurrency": "RUB",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Компонентный ремонт материнских плат, видеокарт и цепей питания",
-            "description": "BGA-пайка чипов, восстановление после попадания жидкости, замена разъёмов питания."
-          }
+          "@type": "Offer", "price": "1800", "priceCurrency": "RUB",
+          "itemOffered": { "@type": "Service", "name": "Компонентный ремонт материнских плат, видеокарт и цепей питания", "description": "BGA-пайка чипов, восстановление после попадания жидкости, замена разъёмов питания." }
         },
         {
-          "@type": "Offer",
-          "price": "900",
-          "priceCurrency": "RUB",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Чистка системы охлаждения и замена термопасты",
-            "description": "Профилактика перегрева, удаление пыли, смазка кулеров и нанесение термоинтерфейса."
-          }
+          "@type": "Offer", "price": "900", "priceCurrency": "RUB",
+          "itemOffered": { "@type": "Service", "name": "Чистка системы охлаждения и замена термопасты", "description": "Профилактика перегрева, удаление пыли, смазка кулеров и нанесение термоинтерфейса." }
         }
       ]
     },
@@ -159,7 +132,6 @@
       <div class="container">
         <h2>Популярные услуги и цены на ремонт ноутбуков</h2>
         <p class="section__desc">Точная стоимость фиксируется после бесплатной аппаратной диагностики и не меняется в процессе работы.</p>
-        
         <div class="cards-grid">
           <article class="card" itemprop="makesOffer" itemscope itemtype="https://schema.org/Offer">
             <div itemprop="itemOffered" itemscope itemtype="https://schema.org/Service">
@@ -169,7 +141,6 @@
             </div>
             <p class="price">от <span itemprop="price" content="1200">1 200</span> <span itemprop="priceCurrency" content="RUB">₽</span></p>
           </article>
-
           <article class="card" itemprop="makesOffer" itemscope itemtype="https://schema.org/Offer">
             <div itemprop="itemOffered" itemscope itemtype="https://schema.org/Service">
               <img src="images/motherboard-repair.webp" alt="Компонентный ремонт материнской платы и видеокарты ноутбука" width="400" height="250" loading="lazy">
@@ -178,7 +149,6 @@
             </div>
             <p class="price">от <span itemprop="price" content="1800">1 800</span> <span itemprop="priceCurrency" content="RUB">₽</span></p>
           </article>
-
           <article class="card" itemprop="makesOffer" itemscope itemtype="https://schema.org/Offer">
             <div itemprop="itemOffered" itemscope itemtype="https://schema.org/Service">
               <img src="images/cooling-cleaning.webp" alt="Чистка системы охлаждения ноутбука и замена термопасты" width="400" height="250" loading="lazy">
@@ -188,7 +158,6 @@
             <p class="price">от <span itemprop="price" content="900">900</span> <span itemprop="priceCurrency" content="RUB">₽</span></p>
           </article>
         </div>
-
         <p style="margin-top: 1.5rem;">
           <a href="services.html" class="btn btn--secondary">Все услуги</a>
           <a href="prices.html" class="btn btn--secondary">Подробный прайс-лист</a>
@@ -200,7 +169,6 @@
       <div class="container">
         <h2>Срочный ремонт ноутбуков с выездом на дом по Новосибирску</h2>
         <p class="section__desc">Не хотите тратить время на дорогу в сервис? Инженер приедет к вам домой или в офис в течение 40 минут со всем необходимым оборудованием.</p>
-        
         <div class="districts">
           <h3>Обслуживание во всех районах города</h3>
           <ul class="districts__list">
@@ -265,7 +233,6 @@
             <cite itemprop="author" itemscope itemtype="https://schema.org/Person">— <span itemprop="name">Алексей К.</span>, Новосибирск</cite>
           </blockquote>
         </div>
-
         <div class="cta-box">
           <h3>Оставить заявку на бесплатную диагностику</h3>
           <p>Перейдите на страницу оформления заявки — мастер свяжется с вами в течение 10 минут.</p>
